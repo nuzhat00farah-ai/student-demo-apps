@@ -1,0 +1,19 @@
+{
+  "budget": 0.0,
+  "expenses": [
+    {
+      "id": "bfc08791",
+      "date": "2026-12-06",
+      "name": "outing",
+      "category": "Shopping",
+      "amount": 3.0
+    },
+    {
+      "id": "593091e0",
+      "date": "2026-12-02",
+      "name": "bus",
+      "category": "Transport",
+      "amount": 6.0
+    }
+  ]
+}
